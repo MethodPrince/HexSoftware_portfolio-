@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #222;
+    position: sticky;
+    top: 0;
+}
+
+nav .logo {
+    color: #00adb5;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #00adb5;
+}
+
+/* Sections */
+.section {
+    padding: 60px 40px;
+}
+
+#bio {
+    background: #fff;
+    text-align: center;
+}
+
+#bio span {
+    color: #00adb5;
+}
+
+/* Skills */
+.skill {
+    margin: 20px 0;
+}
+
+.progress {
+    background: #ddd;
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0;
+    background: #00adb5;
+    transition: width 1.5s ease;
+}
+
+/* Experience Card */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+}
+
+/* Contact */
+form {
+    max-width: 500px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    background: #00adb5;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #028a90;
+}
+
+#successMessage {
+    color: green;
+    margin-top: 10px;
+}
+/* ================= CV SECTION ================= */
+#cv {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 60px 50px;
+    margin-top: 60px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+#cv h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #0f172a;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+#cv h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #2563eb;
+    display: block;
+    margin: 12px auto 0;
+    border-radius: 10px;
+}
+
+/* Section titles */
+#cv h3 {
+    margin-top: 35px;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+    color: #2563eb;
+}
+
+/* Paragraph text */
+#cv p {
+    margin-bottom: 12px;
+    color: #374151;
+    line-height: 1.7;
+}
+
+/* Highlight name */
+#cv h3:first-of-type {
+    font-size: 1.8rem;
+    color: #0f172a;
+}
+
+/* Lists */
+#cv .list {
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+#cv .list li {
+    margin-bottom: 8px;
+    color: #374151;
+    position: relative;
+    padding-left: 15px;
+}
+
+#cv .list li::before {
+    content: "•";
+    color: #2563eb;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Work experience box */
+#cv h3 + p {
+    background: #f1f5f9;
+    padding: 15px;
+    border-left: 5px solid #2563eb;
+    border-radius: 10px;
+}
+
+/* Reference cards */
+#cv p strong {
+    color: #0f172a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #cv {
+        padding: 40px 25px;
+    }
+
+    #cv h2 {
+        font-size: 1.8rem;
+    }
+
+    #cv h3 {
+        font-size: 1.2rem;
+    }/* Download CV Button */
+.cv-download-btn {
+    display: inline-block;
+    margin: 20px auto 40px;
+    padding: 12px 30px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cv-download-btn:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
+
+
+
+}
+
+/* Toggle References Button */
+.toggle-btn {
+    background: #0f172a;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: background 0.3s ease;
+}
+
+.toggle-btn:hover {
+    background: #2563eb;
+}

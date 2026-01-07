@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2 class="logo">MyPortfolio</h2>
+        <ul>
+            <li><a href="#bio">Bio</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Bio Section -->
+    <section id="bio" class="section">
+        <h1>Hello, I'm <span>Method Prince</span></h1>
+        <p>
+            I am an ICT graduate passionate about software development,
+            web technologies, and problem solving. I enjoy building
+            applications that solve real-life problems.   
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2>My Skills</h2>
+
+        <div class="skill">
+            <span>HTML</span>
+            <div class="progress">
+                <div class="progress-bar" data-progress="90"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>CSS</span>
+            <div class="progress">
+                <div class="progress-bar" data-progress="80"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>JavaScript</span>
+            <div class="progress">
+                <div class="progress-bar" data-progress="70"></div>
+            </div>
+        </div>
+    </section>
+ 
+    <!-- CV Section -->
+<section id="cv" class="section">
+    <h2>Curriculum Vitae</h2>
+
+    <h3>METHOD PRINCE MBOWANA</h3>
+    <p>
+        <strong>Email:</strong> princembowana013@gmail.com <br>
+        <strong>Phone:</strong> 072 617 3997 / 072 554 0530 <br>
+        <strong>Date of Birth:</strong> 02 July 2003 <br>
+        <strong>Nationality:</strong> South African
+    </p>
+
+    <h3>Professional Profile</h3>
+    <p>
+        A motivated and detail-oriented ICT graduate (qualification completed, graduation pending)
+        with a strong foundation in web development and programming. Passionate about technology,
+        innovation, and emerging digital solutions, with a particular interest in the Internet of
+        Things (IoT). Demonstrates excellent analytical and problem-solving abilities, strong
+        adaptability to new technologies, and the ability to work effectively under pressure.
+        Eager to gain practical industry experience, contribute to a dynamic team, and support
+        innovative, data-driven solutions that positively impact the township economy.
+    </p>
+
+    <h3>Technical Skills & Competencies</h3>
+    <ul class="list">
+        <li><strong>Programming & Web Development:</strong> HTML, CSS, JavaScript</li>
+        <li><strong>Backend & Programming:</strong> PHP, Python</li>
+        <li><strong>Java Technologies:</strong> Java, Jakarta EE</li>
+        <li>Web and backend development fundamentals</li>
+        <li>Cybersecurity Awareness (Privacy for Students)</li>
+    </ul>
+
+    <h3>Professional Skills</h3>
+    <ul class="list">
+        <li>Analytical Thinking & Problem-Solving</li>
+        <li>Team Collaboration</li>
+        <li>Strong Communication Skills</li>
+        <li>Excellent Attention to Detail</li>
+        <li>Adaptability to New Technologies</li>
+        <li>Ability to Work Under Pressure</li>
+    </ul>
+
+    <h3>Work Experience</h3>
+    <p>
+        <strong>ICT Mentor</strong><br>
+        University of Mpumalanga<br>
+        Duration: 2 Years
+    </p>
+    <ul class="list">
+        <li>Mentored students in programming and ICT-related modules</li>
+        <li>Assisted with coding logic, debugging, and system concepts</li>
+        <li>Provided academic support during practical sessions and tutorials</li>
+        <li>Promoted peer learning and improved student performance</li>
+    </ul>
+
+    <h3>Education</h3>
+    <p>
+        <strong>National Diploma in Information and Communication Technology</strong><br>
+        University of Mpumalanga (UMP)<br>
+        Qualification Completed – Graduation Pending
+    </p>
+    <p>
+        <strong>National Senior Certificate</strong><br>
+        Completed
+    </p>
+
+    <h3>Certifications & Achievements</h3>
+    <ul class="list">
+        <li>IBM Data Science Tools</li>
+        <li>IBM Data Science 101</li>
+        <li>FNB App Academy Certificate – FNB</li>
+        <li>Hackathon Participation Certificate (Innovation & Problem-Solving)</li>
+        <li>Privacy for Students (Cybersecurity Awareness)</li>
+    </ul>
+
+    <a href="Method_Prince_Mbowana_CV.pdf"
+   class="cv-download-btn"
+   target="_blank">
+   Download CV (PDF)
+</a>
+
+</section>
+
+<h3>References</h3>
+
+<button class="toggle-btn" onclick="toggleReferences()">
+    Show References
+</button>
+
+<div id="references" style="display: none;">
+    <p>
+        <strong>Precious Leutle</strong><br>
+        University of Mpumalanga<br>
+        Phone: +27 71 576 2754<br>
+        Email: precious.leutle@ump.ac.za
+    </p>
+
+    <p>
+        <strong>Trust Nkomo</strong><br>
+        University of Mpumalanga<br>
+        Phone: +27 73 607 6819
+    </p>
+
+    <p>
+        <strong>Rivalani Hlangwane</strong><br>
+        Phone: +27 73 578 1211<br>
+        Email: rivalani.hlangwani@ump.ac.za
+    </p>
+</div>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <h2>Experience</h2>
+        <div class="card">
+            <h3>Student Developer</h3>
+            <p>
+                Built academic projects using HTML, CSS, JavaScript,
+                React Native, and MongoDB including a campus navigation system.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+  <!-- EmailJS SDK -->
+<form id="contactForm">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+</form>
+
+<p id="successMessage"></p>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
